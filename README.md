@@ -30,11 +30,13 @@ Evaluar el desempeño del servicio de suscripción **RappiPlus** de punta a punt
 - La mayor fuga del funnel está **entre iniciar checkout y agregar el pago** (86,7 %: 958 usuarios abandonan).
 - La retención es pareja entre cohortes: ningún mes muestra un problema puntual.
 - El nuevo diseño de checkout (16,29 % vs. 15,69 %) **no mejora la conversión de forma significativa**.
+- El drill-through por producto muestra que **Laptop-Gaming-16GB pierde dinero**: vende $1,08 M con un costo de $1,18 M (profit bruto −$93,6 mil), con pedidos vendidos muy por debajo del costo.
 
 ## Recomendaciones
 1. Simplificar el paso de pago y revisar los métodos disponibles.
 2. No implementar el nuevo checkout solo por conversión; extender el experimento si se espera un efecto pequeño.
 3. Revisar el tracking: hay más usuarios en "carrito" que en "selección de producto".
+4. Revisar precio y descuentos de Laptop-Gaming-16GB, el único producto con profit bruto negativo.
 
 ## Archivos
 | Archivo | Contenido |
@@ -46,5 +48,14 @@ Evaluar el desempeño del servicio de suscripción **RappiPlus** de punta a punt
 > Las credenciales de la base de datos del curso se ocultaron en esta versión pública.
 
 ## Vista del dashboard
-<!-- Agregar capturas: imagenes/overview.png e imagenes/detalle.png -->
-_Capturas en preparación._
+**Overview ejecutivo:** KPIs, evolución mensual, revenue YTD y revenue vs. profit bruto por categoría.
+
+![Overview ejecutivo](imagenes/overview.png)
+
+**Detalle:** unidades por producto y tabla de pedidos con profit en semáforo, con filtros de fecha y categoría.
+
+![Detalle por producto](imagenes/detalle.png)
+
+**Drill-through por producto:** al seleccionar un producto se ven todos sus pedidos.
+
+![Drill-through Laptop-Gaming-16GB](imagenes/drillthrough_producto.png)
